@@ -1,5 +1,2 @@
-# tutoria
-# it教程
-# tutorial feature-A
-
-# ~\Hello-World\git-tutoria.README.md 
+# 另一个开发人员 拿到f-B  修改代码 上传代码
+# 多谢一行代码 看看效果
