@@ -1,5 +1,3 @@
-# tutoria
-# it教程
-# tutorial feature-A
+# 假如我是另一名开发人员，在本文件中添加一行文字
 
-# ~\Hello-World\git-tutoria.README.md 
+ 
